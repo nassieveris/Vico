@@ -1,0 +1,99 @@
+# ================================
+# VICO APP - .gitignore
+# ================================
+
+# =============
+# Dependencies
+# =============
+node_modules/
+.pnp/
+.pnp.js
+
+# =============
+# Build outputs
+# =============
+dist/
+build/
+.svelte-kit/
+.vercel/
+.netlify/
+.output/
+
+# =============
+# Environment
+# =============
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# =============
+# Logs
+# =============
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =============
+# OS files
+# =============
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =============
+# IDE / Editors
+# =============
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+.project
+.classpath
+.settings/
+
+# =============
+# Docker
+# =============
+# No ignorar docker-compose.yml ni Dockerfiles
+# Solo ignorar archivos temporales de Docker
+.docker/
+
+# =============
+# Database
+# =============
+# Los datos de PostgreSQL están en un volume de Docker
+# No se incluyen en el repo
+postgres_data/
+
+# =============
+# Testing
+# =============
+coverage/
+.nyc_output/
+
+# =============
+# Cache
+# =============
+.cache/
+.parcel-cache/
+.turbo/
+
+# =============
+# Misc
+# =============
+*.pem
+*.key
+*.cert
+.history/
